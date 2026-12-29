@@ -15,3 +15,5 @@ L’application Fratistique lit [donnees.json](donnees.json) à chaque ouverture
 - Ventes et bénéfices 2025 : chiffres des groupes, relevés sur pea.fr. Ils restent à comparer aux rapports annuels.
 
 Fratistique est indépendante de l’État et des entreprises citées.
+
+Règles de confidentialité de l’application : [CONFIDENTIALITE.md](CONFIDENTIALITE.md).
