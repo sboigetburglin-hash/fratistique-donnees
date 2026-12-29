@@ -1,0 +1,825 @@
+{
+ "version": 1,
+ "miseAJour": "2026-12-29",
+ "budget": {
+  "annee": 2026,
+  "source": "Loi n° 2026-103 du 19 février 2026 de finances pour 2026",
+  "lien": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000053509625",
+  "depensesNettesOfficielles": 452715708907,
+  "note": "Le budget 2027 a été adopté le 18 décembre 2026. Il attend la décision du Conseil constitutionnel.",
+  "depenses": {
+   "total": 525979674860,
+   "postes": [
+    {
+     "nom": "École",
+     "court": "École",
+     "montant": 89621003132,
+     "texte": "Enseignants, collèges, lycées et vie des élèves.",
+     "detail": [
+      {
+       "nom": "Collèges et lycées publics",
+       "montant": 40001618399
+      },
+      {
+       "nom": "Écoles publiques",
+       "montant": 27912141280
+      },
+      {
+       "nom": "Enseignement privé",
+       "montant": 8870628702
+      },
+      {
+       "nom": "Vie de l’élève",
+       "montant": 8060719293
+      },
+      {
+       "nom": "Soutien",
+       "montant": 3045962854
+      },
+      {
+       "nom": "Enseignement agricole",
+       "montant": 1729932604
+      }
+     ]
+    },
+    {
+     "nom": "Défense",
+     "court": "Défense",
+     "montant": 66475476236,
+     "texte": "Armées françaises : personnel, matériel et opérations.",
+     "detail": [
+      {
+       "nom": "Personnel et soutien",
+       "montant": 25616379571
+      },
+      {
+       "nom": "Équipement des forces",
+       "montant": 22845477309
+      },
+      {
+       "nom": "Préparation et emploi des forces",
+       "montant": 15745132934
+      },
+      {
+       "nom": "Recherche et renseignement",
+       "montant": 2268486422
+      }
+     ]
+    },
+    {
+     "nom": "Intérêts de la dette et garanties",
+     "court": "Intérêts",
+     "montant": 60341209199,
+     "texte": "Intérêts payés à ceux qui prêtent à l’État, et garanties accordées.",
+     "detail": [
+      {
+       "nom": "Intérêts de la dette de l’État",
+       "montant": 58615000000
+      },
+      {
+       "nom": "Garanties",
+       "montant": 790362961
+      },
+      {
+       "nom": "Dette reprise à SNCF Réseau",
+       "montant": 661000000
+      }
+     ]
+    },
+    {
+     "nom": "Versé aux collectivités",
+     "court": "Collectivités",
+     "montant": 44824085404,
+     "texte": "Part des recettes reversée aux communes, départements et régions.",
+     "detail": []
+    },
+    {
+     "nom": "Universités et recherche",
+     "court": "Recherche",
+     "montant": 31633945500,
+     "texte": "Universités, bourses, laboratoires et recherche spatiale.",
+     "detail": [
+      {
+       "nom": "Universités",
+       "montant": 15724196101
+      },
+      {
+       "nom": "Recherche scientifique",
+       "montant": 8176112918
+      },
+      {
+       "nom": "Vie étudiante",
+       "montant": 3274887522
+      },
+      {
+       "nom": "Recherche spatiale",
+       "montant": 1830751132
+      },
+      {
+       "nom": "Recherche énergie et mobilité",
+       "montant": 1482022164
+      }
+     ]
+    },
+    {
+     "nom": "Solidarité",
+     "court": "Solidarité",
+     "montant": 31281524154,
+     "texte": "Handicap, prime d’activité et aide aux plus fragiles.",
+     "detail": [
+      {
+       "nom": "Handicap et dépendance",
+       "montant": 16397720590
+      },
+      {
+       "nom": "Inclusion et protection des personnes",
+       "montant": 14785155974
+      },
+      {
+       "nom": "Égalité femmes-hommes",
+       "montant": 98647590
+      }
+     ]
+    },
+    {
+     "nom": "Versé à l’Union européenne",
+     "court": "Europe",
+     "montant": 28439880549,
+     "texte": "Contribution de la France au budget européen.",
+     "detail": []
+    },
+    {
+     "nom": "Police, gendarmerie et secours",
+     "court": "Sécurité",
+     "montant": 25844617241,
+     "texte": "Sécurité intérieure, sécurité civile et sécurité routière.",
+     "detail": [
+      {
+       "nom": "Police nationale",
+       "montant": 13837870897
+      },
+      {
+       "nom": "Gendarmerie nationale",
+       "montant": 11054908790
+      },
+      {
+       "nom": "Sécurité civile",
+       "montant": 874722402
+      },
+      {
+       "nom": "Sécurité routière",
+       "montant": 77115152
+      }
+     ]
+    },
+    {
+     "nom": "Écologie et transports",
+     "court": "Écologie",
+     "montant": 22762823002,
+     "texte": "Énergie, transports, biodiversité et prévention des risques.",
+     "detail": [
+      {
+       "nom": "Service public de l’énergie",
+       "montant": 9583676708
+      },
+      {
+       "nom": "Transports",
+       "montant": 4607896985
+      },
+      {
+       "nom": "Pilotage",
+       "montant": 3199291630
+      },
+      {
+       "nom": "Prévention des risques",
+       "montant": 1458914694
+      },
+      {
+       "nom": "Énergie et climat",
+       "montant": 1126145522
+      },
+      {
+       "nom": "Fonds vert",
+       "montant": 1069932447
+      }
+     ]
+    },
+    {
+     "nom": "Logement et territoires",
+     "court": "Logement",
+     "montant": 22570898614,
+     "texte": "Aides au logement, hébergement d’urgence et villes.",
+     "detail": [
+      {
+       "nom": "Aides au logement",
+       "montant": 16572135643
+      },
+      {
+       "nom": "Hébergement d’urgence et insertion",
+       "montant": 3071443369
+      },
+      {
+       "nom": "Amélioration de l’habitat",
+       "montant": 1945445390
+      },
+      {
+       "nom": "Politique de la ville",
+       "montant": 636746960
+      }
+     ]
+    },
+    {
+     "nom": "Travail et emploi",
+     "court": "Emploi",
+     "montant": 20820551935,
+     "texte": "Apprentissage, formation et accompagnement vers l’emploi.",
+     "detail": [
+      {
+       "nom": "Développement de l’emploi, apprentissage",
+       "montant": 11804336961
+      },
+      {
+       "nom": "Accès et retour à l’emploi",
+       "montant": 6886589997
+      },
+      {
+       "nom": "Soutien des ministères sociaux",
+       "montant": 2053300137
+      }
+     ]
+    },
+    {
+     "nom": "Justice",
+     "court": "Justice",
+     "montant": 12966577407,
+     "texte": "Tribunaux, prisons et protection de la jeunesse.",
+     "detail": [
+      {
+       "nom": "Prisons",
+       "montant": 5505481850
+      },
+      {
+       "nom": "Tribunaux",
+       "montant": 4742409588
+      },
+      {
+       "nom": "Protection de la jeunesse",
+       "montant": 1149682851
+      },
+      {
+       "nom": "Accès au droit",
+       "montant": 806651453
+      },
+      {
+       "nom": "Pilotage",
+       "montant": 755917817
+      }
+     ]
+    },
+    {
+     "nom": "Autres missions",
+     "court": "Autres",
+     "montant": 68397082487,
+     "texte": "Impôts et douanes, retraites spéciales, préfectures, agriculture, culture et une quinzaine d’autres missions.",
+     "detail": [
+      {
+       "nom": "Gestion des finances publiques",
+       "montant": 11017882630
+      },
+      {
+       "nom": "Régimes sociaux et de retraite",
+       "montant": 6067878084
+      },
+      {
+       "nom": "Administration générale et territoriale de l’État",
+       "montant": 5081543463
+      },
+      {
+       "nom": "Remboursements d’impôts locaux",
+       "montant": 4426000000
+      },
+      {
+       "nom": "France 2030, investissements d’avenir",
+       "montant": 4397829332
+      },
+      {
+       "nom": "Agriculture, alimentation, forêt",
+       "montant": 4125856189
+      },
+      {
+       "nom": "Relations avec les collectivités",
+       "montant": 3959044081
+      },
+      {
+       "nom": "Culture",
+       "montant": 3744547181
+      },
+      {
+       "nom": "Aide publique au développement",
+       "montant": 3569384015
+      },
+      {
+       "nom": "Économie",
+       "montant": 3512606546
+      },
+      {
+       "nom": "Action extérieure de l’État",
+       "montant": 3454425325
+      },
+      {
+       "nom": "Outre-mer",
+       "montant": 3277446171
+      },
+      {
+       "nom": "Immigration, asile et intégration",
+       "montant": 2130584454
+      },
+      {
+       "nom": "Santé",
+       "montant": 1888133258
+      },
+      {
+       "nom": "Monde combattant, mémoire",
+       "montant": 1729987774
+      },
+      {
+       "nom": "Sport, jeunesse et vie associative",
+       "montant": 1258895900
+      },
+      {
+       "nom": "Pouvoirs publics",
+       "montant": 1140179221
+      },
+      {
+       "nom": "Direction de l’action du Gouvernement",
+       "montant": 1052475340
+      },
+      {
+       "nom": "Conseil et contrôle de l’État",
+       "montant": 866116724
+      },
+      {
+       "nom": "Médias, livre et industries culturelles",
+       "montant": 702973552
+      },
+      {
+       "nom": "Transformation et fonction publiques",
+       "montant": 518293247
+      },
+      {
+       "nom": "Crédits non répartis",
+       "montant": 475000000
+      }
+     ]
+    }
+   ]
+  },
+  "recettes": {
+   "total": 392503115022,
+   "postes": [
+    {
+     "nom": "Impôt sur le revenu",
+     "court": "Revenu",
+     "montant": 99836208951,
+     "texte": "Payé par les ménages sur leurs revenus.",
+     "detail": []
+    },
+    {
+     "nom": "TVA",
+     "court": "TVA",
+     "montant": 99805199715,
+     "texte": "Part de la TVA gardée par l’État. Le reste va surtout à la Sécurité sociale et aux collectivités.",
+     "detail": []
+    },
+    {
+     "nom": "Impôt sur les sociétés",
+     "court": "Sociétés",
+     "montant": 61628838886,
+     "texte": "Payé par les entreprises sur leurs bénéfices.",
+     "detail": []
+    },
+    {
+     "nom": "Recettes non fiscales",
+     "court": "Hors impôts",
+     "montant": 28900104103,
+     "texte": "Argent qui ne vient pas des impôts.",
+     "detail": [
+      {
+       "nom": "Remboursements et intérêts de prêts",
+       "montant": 7863713959
+      },
+      {
+       "nom": "Dividendes",
+       "montant": 5175212567
+      },
+      {
+       "nom": "Amendes",
+       "montant": 2695870585
+      },
+      {
+       "nom": "Ventes de biens et services",
+       "montant": 2525138796
+      },
+      {
+       "nom": "Domaine de l’État",
+       "montant": 1359819260
+      },
+      {
+       "nom": "Divers",
+       "montant": 9280348936
+      }
+     ]
+    },
+    {
+     "nom": "Taxes sur les énergies",
+     "court": "Énergies",
+     "montant": 25290133401,
+     "texte": "Carburants, gaz et électricité.",
+     "detail": [
+      {
+       "nom": "Carburants",
+       "montant": 17469533401
+      },
+      {
+       "nom": "Électricité",
+       "montant": 5585300000
+      },
+      {
+       "nom": "Gaz",
+       "montant": 2226300000
+      }
+     ]
+    },
+    {
+     "nom": "Successions et donations",
+     "court": "Successions",
+     "montant": 21418317645,
+     "texte": "Droits payés lors d’un héritage ou d’une donation.",
+     "detail": [
+      {
+       "nom": "Successions",
+       "montant": 16995331339
+      },
+      {
+       "nom": "Donations",
+       "montant": 4422986306
+      }
+     ]
+    },
+    {
+     "nom": "Prélèvement de solidarité",
+     "court": "Solidarité",
+     "montant": 15634906822,
+     "texte": "Prélevé sur les revenus du patrimoine et des placements.",
+     "detail": []
+    },
+    {
+     "nom": "Contribution des grandes entreprises",
+     "court": "Grandes entr.",
+     "montant": 7300000000,
+     "texte": "Contribution exceptionnelle sur les bénéfices des plus grands groupes.",
+     "detail": []
+    },
+    {
+     "nom": "Autres impôts et taxes",
+     "court": "Autres",
+     "montant": 32689405499,
+     "texte": "Total obtenu après déduction de 10,5 milliards d’euros de remboursements d’impôts.",
+     "detail": [
+      {
+       "nom": "Impôt sur les revenus de capitaux",
+       "montant": 4800000000
+      },
+      {
+       "nom": "CVAE, impôt de production",
+       "montant": 4041291801
+      },
+      {
+       "nom": "Loto et jeux de la FDJ",
+       "montant": 3233000000
+      },
+      {
+       "nom": "Impôt sur la fortune immobilière",
+       "montant": 3094517338
+      },
+      {
+       "nom": "Taxe sur les transactions financières",
+       "montant": 2630000000
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "entreprises": {
+  "dateBourse": "2 décembre 2026",
+  "anneeComptes": 2025,
+  "liste": [
+   {
+    "nom": "L’Oréal",
+    "secteur": "Cosmétiques",
+    "valeur": 243400000000,
+    "ventes": 44050000000,
+    "benefice": 6130000000
+   },
+   {
+    "nom": "LVMH",
+    "secteur": "Luxe",
+    "valeur": 195600000000,
+    "ventes": 80810000000,
+    "benefice": 10880000000
+   },
+   {
+    "nom": "TotalEnergies",
+    "secteur": "Énergie",
+    "valeur": 187700000000,
+    "ventes": 178053097345,
+    "benefice": 11619469027
+   },
+   {
+    "nom": "Airbus",
+    "secteur": "Aéronautique et défense",
+    "valeur": 160500000000,
+    "ventes": 73420000000,
+    "benefice": 5220000000
+   },
+   {
+    "nom": "Schneider Electric",
+    "secteur": "Équipement électrique",
+    "valeur": 140600000000,
+    "ventes": 40150000000,
+    "benefice": 4160000000
+   },
+   {
+    "nom": "Hermès",
+    "secteur": "Luxe",
+    "valeur": 136800000000,
+    "ventes": 16000000000,
+    "benefice": 4520000000
+   },
+   {
+    "nom": "Safran",
+    "secteur": "Aéronautique et défense",
+    "valeur": 128900000000,
+    "ventes": 31190000000,
+    "benefice": 7180000000
+   },
+   {
+    "nom": "Air Liquide",
+    "secteur": "Gaz industriels",
+    "valeur": 123000000000,
+    "ventes": 26940000000,
+    "benefice": 3520000000
+   },
+   {
+    "nom": "Sanofi",
+    "secteur": "Santé",
+    "valeur": 121700000000,
+    "ventes": 43630000000,
+    "benefice": 7810000000
+   },
+   {
+    "nom": "BNP Paribas",
+    "secteur": "Banque",
+    "valeur": 104000000000,
+    "ventes": 51220000000,
+    "benefice": 12230000000
+   },
+   {
+    "nom": "AXA",
+    "secteur": "Assurance",
+    "valeur": 98300000000,
+    "ventes": 115520000000,
+    "benefice": 9800000000
+   },
+   {
+    "nom": "EssilorLuxottica",
+    "secteur": "Optique",
+    "valeur": 79200000000,
+    "ventes": 28490000000,
+    "benefice": 2320000000
+   },
+   {
+    "nom": "Vinci",
+    "secteur": "Construction et autoroutes",
+    "valeur": 70200000000,
+    "ventes": 74600000000,
+    "benefice": 4900000000
+   },
+   {
+    "nom": "Engie",
+    "secteur": "Énergie",
+    "valeur": 66900000000,
+    "ventes": 71940000000,
+    "benefice": 3830000000
+   },
+   {
+    "nom": "Thales",
+    "secteur": "Aéronautique et défense",
+    "valeur": 50800000000,
+    "ventes": 22140000000,
+    "benefice": 1680000000
+   },
+   {
+    "nom": "Société Générale",
+    "secteur": "Banque",
+    "valeur": 50300000000,
+    "ventes": 27250000000,
+    "benefice": 6000000000
+   },
+   {
+    "nom": "Crédit Agricole",
+    "secteur": "Banque",
+    "valeur": 48300000000,
+    "ventes": 28080000000,
+    "benefice": 7070000000
+   },
+   {
+    "nom": "Danone",
+    "secteur": "Alimentation",
+    "valeur": 47000000000,
+    "ventes": 27280000000,
+    "benefice": 1830000000
+   },
+   {
+    "nom": "ArcelorMittal",
+    "secteur": "Acier",
+    "valeur": 43300000000,
+    "ventes": 54292035398,
+    "benefice": 2787610619
+   },
+   {
+    "nom": "Orange",
+    "secteur": "Télécoms",
+    "valeur": 40500000000,
+    "ventes": 40400000000,
+    "benefice": 538000000
+   },
+   {
+    "nom": "Saint-Gobain",
+    "secteur": "Matériaux",
+    "valeur": 36800000000,
+    "ventes": 46480000000,
+    "benefice": 2880000000
+   },
+   {
+    "nom": "STMicroelectronics",
+    "secteur": "Puces électroniques",
+    "valeur": 35600000000,
+    "ventes": 10442477876,
+    "benefice": 146902655
+   },
+   {
+    "nom": "Legrand",
+    "secteur": "Équipement électrique",
+    "valeur": 34200000000,
+    "ventes": 9480000000,
+    "benefice": 1240000000
+   },
+   {
+    "nom": "Dassault Systèmes",
+    "secteur": "Logiciels",
+    "valeur": 31300000000,
+    "ventes": 6240000000,
+    "benefice": 1200000000
+   },
+   {
+    "nom": "Veolia",
+    "secteur": "Eau et déchets",
+    "valeur": 26900000000,
+    "ventes": 44400000000,
+    "benefice": 1220000000
+   },
+   {
+    "nom": "Publicis",
+    "secteur": "Publicité",
+    "valeur": 26500000000,
+    "ventes": 14550000000,
+    "benefice": 1650000000
+   },
+   {
+    "nom": "Michelin",
+    "secteur": "Pneus",
+    "valeur": 21800000000,
+    "ventes": 25990000000,
+    "benefice": 1660000000
+   },
+   {
+    "nom": "Kering",
+    "secteur": "Luxe",
+    "valeur": 21600000000,
+    "ventes": 14680000000,
+    "benefice": 72000000
+   },
+   {
+    "nom": "Capgemini",
+    "secteur": "Services informatiques",
+    "valeur": 20600000000,
+    "ventes": 22470000000,
+    "benefice": 1600000000
+   },
+   {
+    "nom": "Euronext",
+    "secteur": "Opérateur boursier",
+    "valeur": 18100000000,
+    "ventes": 1820000000,
+    "benefice": 642900000
+   },
+   {
+    "nom": "Pernod Ricard",
+    "secteur": "Vins et spiritueux",
+    "valeur": 17800000000,
+    "ventes": 9400000000,
+    "benefice": 1200000000
+   },
+   {
+    "nom": "Bouygues",
+    "secteur": "Construction, télécoms, médias",
+    "valeur": 17600000000,
+    "ventes": 56880000000,
+    "benefice": 1140000000
+   },
+   {
+    "nom": "Eurofins Scientific",
+    "secteur": "Laboratoires",
+    "valeur": 15800000000,
+    "ventes": 7300000000,
+    "benefice": 473000000
+   },
+   {
+    "nom": "Bureau Veritas",
+    "secteur": "Contrôle et certification",
+    "valeur": 14800000000,
+    "ventes": 6470000000,
+    "benefice": 588000000
+   },
+   {
+    "nom": "Unibail-Rodamco-Westfield",
+    "secteur": "Centres commerciaux",
+    "valeur": 13600000000,
+    "ventes": 2250000000,
+    "benefice": 1450000000
+   },
+   {
+    "nom": "Accor",
+    "secteur": "Hôtels",
+    "valeur": 11300000000,
+    "ventes": 5640000000,
+    "benefice": 449000000
+   },
+   {
+    "nom": "Eiffage",
+    "secteur": "Construction et autoroutes",
+    "valeur": 11200000000,
+    "ventes": 25310000000,
+    "benefice": 1020000000
+   },
+   {
+    "nom": "Carrefour",
+    "secteur": "Supermarchés",
+    "valeur": 10200000000,
+    "ventes": 82100000000,
+    "benefice": 319000000
+   },
+   {
+    "nom": "Stellantis",
+    "secteur": "Automobile",
+    "valeur": 9900000000,
+    "ventes": 153510000000,
+    "benefice": -22370000000
+   },
+   {
+    "nom": "Renault",
+    "secteur": "Automobile",
+    "valeur": 8200000000,
+    "ventes": 57920000000,
+    "benefice": -10930000000
+   }
+  ],
+  "publiques": [
+   {
+    "nom": "EDF",
+    "secteur": "Électricité",
+    "ventes": 113266000000,
+    "benefice": 8367000000
+   },
+   {
+    "nom": "SNCF",
+    "secteur": "Transport",
+    "ventes": 42991000000,
+    "benefice": 1804000000
+   },
+   {
+    "nom": "La Poste",
+    "secteur": "Courrier, colis et banque",
+    "ventes": 34387000000,
+    "benefice": 1160000000
+   }
+  ],
+  "notes": [
+   "La valeur en Bourse change chaque jour : celle-ci date du 2 décembre 2026. Les ventes et les bénéfices couvrent l’année 2025, dans le monde entier. Pour Pernod Ricard, il s’agit de l’exercice clos en juin 2026.",
+   "Pour les banques, les ventes correspondent au produit net bancaire. Pour Unibail-Rodamco-Westfield, ce sont les loyers nets et le résultat récurrent. TotalEnergies, ArcelorMittal et STMicroelectronics publient en dollars : leurs montants sont convertis à 1,13 $ pour 1 €, moyenne de 2025.",
+   "Sources : Euronext via XTB pour la Bourse, comptes annuels des entreprises via pea.fr, communiqués d’EDF, de la SNCF et de La Poste. Information pédagogique, pas un conseil pour investir."
+  ]
+ }
+}
